@@ -1,0 +1,1225 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>直捣穴底免_洞穴探险实拍_地下秘境攻略</title>
+<meta name="description" content="直捣穴底免是一档深入地下洞穴的实拍探险内容品牌，收录溶洞、竖井、地下暗河与废弃矿井探洞条目，提供装备清单、路线难度分级、现场解说与探洞安全规则，适合户外探险爱好者与地质好奇者。">
+<meta name="keywords" content="溶洞探险,竖井绳降,地下暗河,探洞装备,洞穴摄影">
+<style>
+:root{
+  --bg:#0d1210;
+  --bg-soft:#121a17;
+  --panel:#16211d;
+  --panel-2:#1b2823;
+  --line:#2a3a33;
+  --line-soft:#22302a;
+  --text:#e8efe9;
+  --text-2:#a8bab1;
+  --text-3:#7d9188;
+  --accent:#c8f06a;
+  --accent-2:#5fd6a8;
+  --warn:#e8a34a;
+  --radius:14px;
+  --radius-sm:8px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sticky-h:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--sticky-h)}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:var(--font);font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:4px 0}
+button{font-family:inherit}
+
+/* ============ 吸顶公告条 + 页头 ============ */
+.sticky-wrap{position:sticky;top:0;z-index:60}
+.announce{
+  background:linear-gradient(90deg,#1d3327,#243a2c 55%,#1a2a22);
+  border-bottom:1px solid var(--line);
+  font-size:13px;color:var(--text-2);
+}
+.announce-inner{
+  max-width:1360px;margin:0 auto;padding:7px 20px;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 4px rgba(200,240,106,.15);flex:none;
+}
+.announce b{color:var(--accent);font-weight:600}
+.announce a{margin-left:auto;color:var(--accent-2);white-space:nowrap}
+.announce a:hover{text-decoration:underline}
+
+.site-header{
+  background:rgba(13,18,16,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1360px;margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:40px;height:40px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.2}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:.5px}
+.brand-sub{font-size:11px;color:var(--text-3);letter-spacing:2px;text-transform:uppercase}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:8px}
+.main-nav a{
+  padding:6px 11px;border-radius:999px;font-size:13.5px;color:var(--text-2);
+  border:1px solid transparent;transition:.18s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  color:var(--text);background:var(--panel);border-color:var(--line);outline:none;
+}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:8px}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:170px;background:var(--panel);border:1px solid var(--line);
+  border-radius:999px;padding:7px 34px 7px 14px;color:var(--text);
+  font-size:13px;font-family:inherit;transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--accent-2);width:210px;box-shadow:0 0 0 3px rgba(95,214,168,.12)}
+.search-box input::placeholder{color:var(--text-3)}
+.search-btn{
+  position:absolute;right:4px;width:26px;height:26px;border-radius:50%;
+  border:none;background:transparent;color:var(--text-2);cursor:pointer;
+  display:grid;place-items:center;
+}
+.search-btn:hover{color:var(--accent)}
+.search-btn:focus-visible{outline:2px solid var(--accent-2);outline-offset:1px}
+.btn-primary{
+  background:var(--accent);color:#0d1210;border:none;border-radius:999px;
+  padding:8px 16px;font-size:13.5px;font-weight:700;cursor:pointer;transition:.2s;
+}
+.btn-primary:hover{filter:brightness(1.08)}
+.btn-primary:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+/* ============ 通用容器 ============ */
+.container{max-width:1360px;margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;
+  grid-template-columns:182px minmax(0,1fr) 252px;
+  gap:26px;align-items:start;
+  padding:26px 0 40px;
+}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(900px 380px at 15% -10%,rgba(95,214,168,.16),transparent 60%),
+    radial-gradient(700px 400px at 90% 0%,rgba(200,240,106,.10),transparent 55%),
+    var(--bg-soft);
+}
+.hero-inner{
+  max-width:1360px;margin:0 auto;padding:44px 20px 40px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:38px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:1px;color:var(--accent-2);
+  border:1px solid var(--line);background:rgba(95,214,168,.07);
+  padding:4px 12px;border-radius:999px;margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(30px,4.4vw,50px);letter-spacing:1px;
+  background:linear-gradient(92deg,#f2f8ee,#c8f06a 70%,#5fd6a8);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:16px;
+}
+.hero-desc{color:var(--text-2);font-size:15.5px;max-width:560px;margin-bottom:22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.btn-ghost{
+  background:transparent;border:1px solid var(--line);color:var(--text);
+  border-radius:999px;padding:8px 18px;font-size:13.5px;cursor:pointer;
+  transition:.2s;
+}
+.btn-ghost:hover{border-color:var(--accent-2);color:var(--accent-2)}
+.btn-ghost:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap}
+.hero-stat b{display:block;font-size:22px;color:var(--accent);line-height:1.2}
+.hero-stat span{font-size:12.5px;color:var(--text-3)}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 40px rgba(0,0,0,.5))}
+.hero-caption{
+  position:absolute;left:0;bottom:-6px;font-size:12px;color:var(--text-3);
+  background:rgba(13,18,16,.8);border:1px solid var(--line);
+  padding:4px 10px;border-radius:999px;
+}
+
+/* ============ 左频道栏 ============ */
+.channel-col{
+  position:sticky;top:calc(var(--sticky-h) + 16px);
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:14px 12px;
+}
+.side-title{
+  font-size:12px;letter-spacing:2px;color:var(--text-3);
+  text-transform:uppercase;margin-bottom:10px;padding-left:6px;
+}
+.channel-list{list-style:none;margin:0;padding:0}
+.channel-list li{margin:0}
+.channel-list a{
+  display:flex;align-items:center;gap:9px;
+  padding:7px 9px;border-radius:var(--radius-sm);
+  font-size:13.5px;color:var(--text-2);transition:.16s;
+}
+.channel-list a:hover,.channel-list a:focus-visible{
+  background:var(--panel-2);color:var(--text);outline:none;
+}
+.channel-list .ico{
+  width:16px;height:16px;flex:none;color:var(--accent-2);opacity:.85;
+}
+.channel-note{
+  margin-top:14px;padding:10px;border-radius:var(--radius-sm);
+  background:rgba(95,214,168,.06);border:1px dashed var(--line);
+  font-size:12px;color:var(--text-3);line-height:1.6;
+}
+
+/* ============ 主内容区 ============ */
+.main-col{min-width:0}
+.section{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:22px 24px;margin-bottom:22px;
+}
+.section-head{
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px;
+  padding-bottom:12px;border-bottom:1px solid var(--line-soft);
+}
+.section-head h2{font-size:19px;letter-spacing:.5px}
+.section-head .sub{font-size:12.5px;color:var(--text-3)}
+.section-head .more{margin-left:auto;font-size:12.5px;color:var(--accent-2)}
+.section-head .more:hover{text-decoration:underline}
+
+/* 概览 */
+.overview-lead{font-size:15px;color:var(--text-2)}
+.overview-lead strong{color:var(--accent);font-weight:600}
+.overview-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px;
+}
+.ov-item{
+  background:var(--panel-2);border:1px solid var(--line-soft);
+  border-radius:var(--radius-sm);padding:12px 13px;
+}
+.ov-item h4{font-size:13.5px;color:var(--accent-2);margin-bottom:5px}
+.ov-item p{font-size:12.5px;color:var(--text-3);margin:0}
+
+/* 精选卡片 */
+.card-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;
+}
+.card{
+  background:var(--panel-2);border:1px solid var(--line-soft);
+  border-radius:var(--radius-sm);overflow:hidden;display:flex;flex-direction:column;
+  transition:.2s;
+}
+.card:hover{border-color:var(--accent-2);transform:translateY(-2px)}
+.card-img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#0a0f0d}
+.card-body{padding:12px 13px 14px;display:flex;flex-direction:column;flex:1}
+.card-tag{
+  display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;
+  background:rgba(200,240,106,.12);color:var(--accent);border:1px solid rgba(200,240,106,.25);
+  margin-bottom:7px;align-self:flex-start;
+}
+.card h3{font-size:15px;margin-bottom:6px}
+.card-desc{font-size:12.8px;color:var(--text-2);margin:0 0 10px;flex:1}
+.card-meta{
+  display:flex;align-items:center;gap:10px;font-size:11.5px;color:var(--text-3);
+  border-top:1px dashed var(--line-soft);padding-top:8px;flex-wrap:wrap;
+}
+.card-meta .score{color:var(--warn);font-weight:600}
+.card-tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:9px}
+.card-tags span{
+  font-size:11px;color:var(--text-3);background:rgba(255,255,255,.04);
+  border:1px solid var(--line-soft);border-radius:4px;padding:0 6px;
+}
+
+/* 最新更新列表 */
+.update-list{list-style:none;margin:0;padding:0}
+.update-list li{
+  display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;
+  padding:10px 2px;border-bottom:1px solid var(--line-soft);
+}
+.update-list li:last-child{border-bottom:none}
+.u-time{font-size:11.5px;color:var(--accent-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.u-main b{font-size:13.8px;display:block;margin-bottom:1px}
+.u-main span{font-size:12.3px;color:var(--text-3)}
+.u-badge{
+  font-size:11px;padding:1px 7px;border-radius:999px;white-space:nowrap;
+  border:1px solid var(--line);color:var(--text-2);background:var(--panel-2);
+}
+.u-badge.new{color:var(--accent);border-color:rgba(200,240,106,.3)}
+
+/* 分类筛选 */
+.filter-bar{
+  display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;
+}
+.filter-bar button{
+  background:var(--panel-2);border:1px solid var(--line);color:var(--text-2);
+  border-radius:999px;padding:5px 14px;font-size:12.8px;cursor:pointer;transition:.16s;
+}
+.filter-bar button:hover{color:var(--text);border-color:var(--accent-2)}
+.filter-bar button.active{background:var(--accent);color:#0d1210;border-color:var(--accent);font-weight:700}
+.filter-bar button:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
+.filter-result{font-size:12.5px;color:var(--text-3);margin-bottom:10px}
+.cat-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;
+}
+.cat-item{
+  background:var(--panel-2);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:11px 12px;transition:.18s;
+}
+.cat-item:hover{border-color:var(--accent-2)}
+.cat-item b{display:block;font-size:13.5px;margin-bottom:3px}
+.cat-item span{font-size:11.8px;color:var(--text-3)}
+.cat-item.hide{display:none}
+
+/* 深度解析 */
+.deep h3{
+  font-size:15.5px;color:var(--accent-2);margin:20px 0 8px;
+  padding-left:10px;border-left:3px solid var(--accent);
+}
+.deep h3:first-of-type{margin-top:0}
+.deep p{color:var(--text-2);font-size:14px}
+.deep ul{color:var(--text-2);font-size:14px}
+.deep li strong{color:var(--text)}
+
+/* 体验指南步骤 */
+.steps{list-style:none;margin:0;padding:0;counter-reset:step}
+.steps li{
+  counter-increment:step;position:relative;padding:0 0 18px 46px;
+  border-left:2px solid var(--line);margin-left:14px;
+}
+.steps li:last-child{border-left-color:transparent;padding-bottom:0}
+.steps li::before{
+  content:counter(step);position:absolute;left:-15px;top:-2px;
+  width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+  background:var(--panel-2);border:2px solid var(--accent-2);color:var(--accent);
+  font-size:13px;font-weight:700;
+}
+.steps b{display:block;font-size:14px;margin-bottom:3px}
+.steps span{font-size:13px;color:var(--text-3)}
+
+/* FAQ */
+.faq details{
+  border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  background:var(--panel-2);margin-bottom:9px;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:12px 15px;font-size:14px;font-weight:600;
+  list-style:none;display:flex;align-items:center;gap:10px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";color:var(--accent);font-weight:700;font-size:16px;flex:none;
+  width:16px;text-align:center;
+}
+.faq details[open] summary::before{content:"−"}
+.faq summary:focus-visible{outline:2px solid var(--accent-2);outline-offset:-2px}
+.faq .a{padding:0 15px 14px 41px;font-size:13.3px;color:var(--text-2);margin:0}
+
+/* 评论 */
+.comment-grid{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;
+}
+.comment{
+  background:var(--panel-2);border:1px solid var(--line-soft);
+  border-radius:var(--radius-sm);padding:11px 13px;
+}
+.comment-top{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.avatar{
+  width:24px;height:24px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:11px;font-weight:700;color:#0d1210;
+}
+.comment-top b{font-size:12.5px}
+.comment-top time{font-size:11px;color:var(--text-3);margin-left:auto}
+.comment p{font-size:12.8px;color:var(--text-2);margin:0}
+
+/* 资讯 */
+.news-list{display:grid;gap:14px}
+.news-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;
+  padding-bottom:14px;border-bottom:1px solid var(--line-soft);
+}
+.news-item:last-child{border-bottom:none;padding-bottom:0}
+.news-item img{
+  width:132px;height:88px;object-fit:cover;border-radius:var(--radius-sm);
+  background:#0a0f0d;
+}
+.news-item h3{font-size:14.5px;margin-bottom:4px}
+.news-item .date{font-size:11.5px;color:var(--accent-2);margin-bottom:4px;display:block}
+.news-item p{font-size:12.6px;color:var(--text-3);margin:0}
+
+/* 相关推荐标签索引 */
+.tag-index{display:flex;flex-wrap:wrap;gap:8px}
+.tag-index a{
+  font-size:12.8px;padding:6px 13px;border-radius:999px;
+  background:var(--panel-2);border:1px solid var(--line);color:var(--text-2);
+  transition:.16s;
+}
+.tag-index a:hover{border-color:var(--accent-2);color:var(--accent-2)}
+
+/* 榜单 */
+.rank-list{list-style:none;margin:0;padding:0;counter-reset:rank}
+.rank-list li{
+  counter-increment:rank;display:grid;grid-template-columns:26px 1fr auto;
+  gap:10px;align-items:center;padding:9px 2px;border-bottom:1px solid var(--line-soft);
+}
+.rank-list li:last-child{border-bottom:none}
+.rank-list li::before{
+  content:counter(rank);font-size:13px;font-weight:800;color:var(--text-3);
+  text-align:center;
+}
+.rank-list li:nth-child(-n+3)::before{color:var(--accent)}
+.rank-list b{font-size:13.5px;display:block}
+.rank-list span{font-size:11.8px;color:var(--text-3)}
+.rank-list .heat{font-size:12px;color:var(--warn);white-space:nowrap}
+
+/* ============ 右辅助栏 ============ */
+.aside-col{display:flex;flex-direction:column;gap:18px}
+.aside-card{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:15px 16px;
+}
+.aside-card h3{
+  font-size:13.5px;margin-bottom:11px;padding-bottom:9px;
+  border-bottom:1px solid var(--line-soft);display:flex;align-items:center;gap:7px;
+}
+.aside-card h3::before{
+  content:"";width:3px;height:13px;background:var(--accent);border-radius:2px;
+}
+.hot-list{list-style:none;margin:0;padding:0}
+.hot-list li{
+  display:flex;gap:9px;padding:6px 0;font-size:12.8px;
+  border-bottom:1px dashed var(--line-soft);
+}
+.hot-list li:last-child{border-bottom:none}
+.hot-list .n{color:var(--accent-2);font-weight:700;font-size:12px;width:14px;flex:none}
+.hot-list a:hover{color:var(--accent)}
+.aside-note{font-size:11.8px;color:var(--text-3);line-height:1.65;margin:0}
+.gear-list{list-style:none;margin:0;padding:0;font-size:12.8px;color:var(--text-2)}
+.gear-list li{padding:5px 0;display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--line-soft)}
+.gear-list li:last-child{border-bottom:none}
+.gear-list em{font-style:normal;color:var(--accent-2);font-size:11.5px;white-space:nowrap}
+
+/* ============ 页尾 ============ */
+.site-footer{
+  background:var(--bg-soft);border-top:1px solid var(--line);
+  padding:36px 0 26px;margin-top:10px;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:26px;
+}
+.footer-brand .brand{margin-bottom:12px}
+.footer-brand p{font-size:12.8px;color:var(--text-3);max-width:320px}
+.footer-col h4{font-size:13px;margin-bottom:10px;color:var(--text)}
+.footer-col ul{list-style:none;margin:0;padding:0}
+.footer-col li{margin:6px 0}
+.footer-col a{font-size:12.6px;color:var(--text-3)}
+.footer-col a:hover{color:var(--accent-2)}
+.footer-bottom{
+  max-width:1360px;margin:26px auto 0;padding:16px 20px 0;
+  border-top:1px solid var(--line-soft);
+  display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;
+  font-size:11.8px;color:var(--text-3);
+}
+
+/* 无结果 */
+.no-result{
+  display:none;padding:14px;border-radius:var(--radius-sm);
+  background:rgba(232,163,74,.08);border:1px dashed rgba(232,163,74,.35);
+  color:var(--warn);font-size:13px;
+}
+.no-result.show{display:block}
+
+/* ============ 响应式 ============ */
+@media (max-width:1180px){
+  .layout{grid-template-columns:minmax(0,1fr) 250px;gap:22px}
+  .channel-col{
+    position:static;grid-column:1 / -1;
+    display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:11px 14px;
+  }
+  .channel-col .side-title{margin:0;flex:none}
+  .channel-list{display:flex;flex-wrap:wrap;gap:4px;flex:1}
+  .channel-list a{padding:5px 10px;background:var(--panel-2);border:1px solid var(--line-soft)}
+  .channel-note{display:none}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:24px}
+  .hero-visual{order:-1;max-width:420px}
+  .overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--sticky-h:96px}
+  .header-inner{flex-wrap:wrap;gap:10px;padding:10px 15px}
+  .main-nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px;margin-left:0}
+  .main-nav a{white-space:nowrap;border:1px solid var(--line-soft);background:var(--panel)}
+  .header-tools{width:100%;margin-left:0}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .search-box input:focus{width:100%}
+  .layout{grid-template-columns:minmax(0,1fr);padding-top:18px}
+  .aside-col{order:3}
+  .container{padding:0 15px}
+  .hero-inner{padding:28px 15px 30px}
+  .section{padding:17px 16px}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comment-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:96px minmax(0,1fr);gap:11px}
+  .news-item img{width:96px;height:70px}
+  .footer-grid{grid-template-columns:1fr;gap:20px}
+  .update-list li{grid-template-columns:auto 1fr;gap:8px}
+  .update-list .u-badge{grid-column:2;justify-self:start;margin-top:2px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="announce">
+    <div class="announce-inner">
+      <span class="dot" aria-hidden="true"></span>
+      <span>本周新增 <b>6 条深井档案</b>：贵州双河洞第 9 支洞实测记录、浙江仙居竖井 72 米绳降全程已上线</span>
+      <a href="#updates">查看更新 →</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="直捣穴底免 首页">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="lgMark" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#c8f06a"/>
+              <stop offset="1" stop-color="#5fd6a8"/>
+            </linearGradient>
+          </defs>
+          <circle cx="24" cy="24" r="22" fill="none" stroke="url(#lgMark)" stroke-width="2" opacity=".55"/>
+          <path d="M10 15 L24 34 L38 15" fill="none" stroke="url(#lgMark)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M17 20 L24 27 L31 20" fill="none" stroke="url(#lgMark)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/>
+          <circle cx="24" cy="37.5" r="2.4" fill="#c8f06a"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">直捣穴底免</span>
+          <span class="brand-sub">Cave Descent</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主题导航">
+        <a href="#overview">领域概览</a>
+        <a href="#featured">精选条目</a>
+        <a href="#updates">最新更新</a>
+        <a href="#catalog">分类索引</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">体验指南</a>
+        <a href="#faq">常见问题</a>
+        <a href="#comments">洞友评论</a>
+      </nav>
+      <div class="header-tools">
+        <div class="search-box">
+          <input type="search" id="siteSearch" placeholder="搜洞名 / 类型 / 装备" aria-label="在页面内查找条目">
+          <button class="search-btn" id="searchBtn" type="button" aria-label="执行查找">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+        <button class="btn-primary" type="button" id="randomBtn">随机一组洞穴</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero" aria-labelledby="heroH1">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-eyebrow">地下实拍 · 绳索技术 · 洞穴测绘</span>
+        <h1 id="heroH1">直捣穴底免</h1>
+        <p class="hero-desc">
+          一档把镜头带进竖井底部与暗河尽头的洞穴实拍企划。收录溶洞、竖井、地下暗河、废弃矿井四类探洞条目，
+          每条给出深度、绳降段数、通行难度与现场解说，配完整装备清单与撤离预案，供户外探险者与地质爱好者按图索骥。
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#featured" style="display:inline-block;text-decoration:none;">看精选洞穴条目</a>
+          <a class="btn-ghost" href="#guide" style="display:inline-block;">新手探洞顺序</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><b>128</b><span>实拍洞穴档案</span></div>
+          <div class="hero-stat"><b>4</b><span>探洞类型分组</span></div>
+          <div class="hero-stat"><b>96%</b><span>条目附撤离预案</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <svg viewBox="0 0 460 340" role="img" aria-label="竖井剖面示意图：绳索垂下至洞底暗河">
+          <defs>
+            <linearGradient id="rockG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#243a31"/><stop offset="1" stop-color="#111a16"/>
+            </linearGradient>
+            <linearGradient id="waterG" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#2b7a68"/><stop offset="1" stop-color="#5fd6a8"/>
+            </linearGradient>
+            <radialGradient id="glowG" cx="50%" cy="18%" r="60%">
+              <stop offset="0" stop-color="#c8f06a" stop-opacity=".35"/>
+              <stop offset="1" stop-color="#c8f06a" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect x="0" y="0" width="460" height="340" rx="16" fill="url(#rockG)"/>
+          <rect x="0" y="0" width="460" height="340" rx="16" fill="url(#glowG)"/>
+          <ellipse cx="230" cy="42" rx="120" ry="26" fill="#0a0f0d"/>
+          <path d="M110 42 C130 120,150 190,120 300 L340 300 C310 190,330 120,350 42 Z"
+                fill="#0d1512" stroke="#2f4a3e" stroke-width="2"/>
+          <path d="M130 60 C150 130,165 200,150 292" fill="none" stroke="#3a5a4b" stroke-width="1.5" opacity=".7"/>
+          <path d="M320 60 C300 130,290 200,305 292" fill="none" stroke="#3a5a4b" stroke-width="1.5" opacity=".7"/>
+          <line x1="230" y1="48" x2="230" y2="272" stroke="#c8f06a" stroke-width="2" stroke-dasharray="6 5"/>
+          <circle cx="230" cy="272" r="7" fill="#c8f06a"/>
+          <circle cx="230" cy="272" r="14" fill="none" stroke="#c8f06a" stroke-width="1" opacity=".5"/>
+          <path d="M120 292 Q175 268 230 288 Q285 308 340 284 L340 300 L120 300 Z" fill="url(#waterG)" opacity=".85"/>
+          <path d="M120 292 Q175 268 230 288 Q285 308 340 284" fill="none" stroke="#8ff0c8" stroke-width="1.4" opacity=".8"/>
+          <g fill="#5fd6a8" opacity=".55">
+            <circle cx="165" cy="150" r="2"/><circle cx="300" cy="176" r="2.2"/>
+            <circle cx="210" cy="220" r="1.6"/><circle cx="272" cy="130" r="1.8"/>
+          </g>
+          <text x="230" y="326" text-anchor="middle" font-size="11" fill="#7d9188" font-family="sans-serif">竖井剖面 · 单绳下降 72m · 洞底暗河</text>
+        </svg>
+        <span class="hero-caption">浙江仙居竖井 · 实测剖面</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="layout">
+
+      <!-- ============ 左频道栏 ============ -->
+      <aside class="channel-col" aria-label="频道索引">
+        <div class="side-title">频道索引</div>
+        <ul class="channel-list">
+          <li><a href="#catalog"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 18c3-6 6-9 9-9s6 3 9 9" stroke-linecap="round"/><circle cx="12" cy="6" r="2.4"/></svg>溶洞探险</a></li>
+          <li><a href="#catalog"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M7 8l5-5 5 5" stroke-linecap="round" stroke-linejoin="round"/></svg>竖井绳降</a></li>
+          <li><a href="#catalog"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 16c3 0 4-3 7-3s4 3 7 3 4-3 4-3M3 20c3 0 4-3 7-3s4 3 7 3 4-3 4-3" stroke-linecap="round"/></svg>地下暗河</a></li>
+          <li><a href="#catalog"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11" stroke-linejoin="round"/><path d="M9 20v-6h6v6" stroke-linejoin="round"/></svg>废弃矿井</a></li>
+          <li><a href="#catalog"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke-linecap="round"/></svg>洞穴摄影</a></li>
+          <li><a href="#catalog"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" stroke-linecap="round"/></svg>测绘与图纸</a></li>
+          <li><a href="#catalog"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 4v6c0 4-3 7-7 8-4-1-7-4-7-8V7z" stroke-linejoin="round"/></svg>安全与救援</a></li>
+          <li><a href="#catalog"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19l7-14 7 14z" stroke-linejoin="round"/></svg>装备清单</a></li>
+          <li><a href="#faq"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.6 2.6 0 115 1c0 1.5-2.5 1.8-2.5 3.5" stroke-linecap="round"/><circle cx="12" cy="17.4" r=".9" fill="currentColor" stroke="none"/></svg>新手问答</a></li>
+          <li><a href="#comments"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" stroke-linejoin="round"/></svg>洞友评论</a></li>
+        </ul>
+        <div class="channel-note">竖井条目均标注绳降段数与最低绳索长度，出发前请对照装备清单核对备份绳。</div>
+      </aside>
+
+      <!-- ============ 主内容区 ============ -->
+      <div class="main-col">
+
+        <!-- 1 领域概览 -->
+        <section class="section" id="overview">
+          <div class="section-head">
+            <h2>洞穴探底领域概览</h2>
+            <span class="sub">四类洞穴形态与当前可关注的具体方向</span>
+          </div>
+          <p class="overview-lead">
+            直捣穴底免 关注的不是“打卡式看洞”，而是把一路下到洞底的完整过程拍清楚。当前地下探险内容大致分四类形态：
+            <strong>溶洞</strong>以钟乳石、石笋与大厅空间为主，观赏性强、技术门槛低；
+            <strong>竖井</strong>靠单绳技术（SRT）垂直下降，考验绳索与锚点判断；
+            <strong>地下暗河</strong>需要涉水与潜水装备，水温常年 12—16℃；
+            <strong>废弃矿井</strong>结构人工但极易塌方，属于专业级。
+          </p>
+          <p class="overview-lead">
+            近两年值得关注的具体方向有：贵州双河洞系统的连续支洞测绘、重庆武隆天坑群的新竖井贯通、广西乐业天坑底部的原始森林样带，
+            以及一批用激光测距仪重绘的旧矿井平面图。这些条目共同点是——可验证的深度数据、明确的撤离路线，以及有现场解说的完整下降记录。
+          </p>
+          <div class="overview-grid">
+            <div class="ov-item"><h4>看形态</h4><p>溶洞看沉积景观，竖井看垂直落差，暗河看水流与水温，矿井看人工支护。</p></div>
+            <div class="ov-item"><h4>看技术</h4><p>是否需要绳降、是否需要涉水、锚点是否现成，决定了入门门槛高低。</p></div>
+            <div class="ov-item"><h4>看数据</h4><p>深度、长度、下降段数、往返耗时，四项齐全的条目才适合做行程参考。</p></div>
+          </div>
+        </section>
+
+        <!-- 2 精选内容推荐 -->
+        <section class="section" id="featured">
+          <div class="section-head">
+            <h2>精选洞穴条目</h2>
+            <span class="sub">按可看性与技术门槛筛选的 9 条</span>
+            <a class="more" href="#updates">最新上线 →</a>
+          </div>
+          <div class="card-grid" id="cardGrid">
+
+            <article class="card" data-key="双河洞 溶洞 贵州 支洞">
+              <img class="card-img" src="https://picsum.photos/seed/shuanghe-dong14/400/300" width="400" height="300" loading="lazy" alt="贵州双河洞第 9 支洞钟乳石大厅">
+              <div class="card-body">
+                <span class="card-tag">溶洞</span>
+                <h3>贵州双河洞 · 第 9 支洞</h3>
+                <div class="card-tags"><span>钟乳石大厅</span><span>支洞测绘</span></div>
+                <p class="card-desc">亚洲最长洞穴系统的一支，本条目记录 1.8 公里徒步段与两处 20 米级石笋群，全程有栈道与照明，适合第一次下洞的人建立空间感。</p>
+                <div class="card-meta"><span class="score">9.2</span><span>深度 210m</span><span>徒步 1.8km</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-key="仙居 竖井 浙江 绳降">
+              <img class="card-img" src="https://picsum.photos/seed/xianju-shujing07/400/300" width="400" height="300" loading="lazy" alt="浙江仙居竖井 72 米绳降井口">
+              <div class="card-body">
+                <span class="card-tag">竖井</span>
+                <h3>浙江仙居 · 72 米竖井</h3>
+                <div class="card-tags"><span>单绳下降</span><span>双锚点</span></div>
+                <p class="card-desc">华东地区少见的连续落差竖井，分两段下降、中段有天然平台可换绳。井壁渗水明显，条目内含锚点位置图与雨天弃行判断标准。</p>
+                <div class="card-meta"><span class="score">8.8</span><span>落差 72m</span><span>2 段绳降</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-key="乐业 天坑 广西 暗河">
+              <img class="card-img" src="https://picsum.photos/seed/leye-tiankeng21/400/300" width="400" height="300" loading="lazy" alt="广西乐业天坑底部原始森林与暗河入口">
+              <div class="card-body">
+                <span class="card-tag">天坑暗河</span>
+                <h3>广西乐业 · 天坑底部暗河</h3>
+                <div class="card-tags"><span>涉水段</span><span>原始森林</span></div>
+                <p class="card-desc">坑底保留独立小气候，暗河入口处水温常年 14℃。条目给出涉水深度分界点与必须穿救生衣的河段，适合已有绳索基础的人进阶。</p>
+                <div class="card-meta"><span class="score">9.0</span><span>坑深 613m</span><span>涉水 400m</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-key="武隆 竖井 重庆 贯通">
+              <img class="card-img" src="https://picsum.photos/seed/wulong-shujing33/400/300" width="400" height="300" loading="lazy" alt="重庆武隆天坑群新贯通竖井井壁">
+              <div class="card-body">
+                <span class="card-tag">竖井</span>
+                <h3>重庆武隆 · 新贯通竖井</h3>
+                <div class="card-tags"><span>天坑群</span><span>井壁裂隙</span></div>
+                <p class="card-desc">2024 年完成上下贯通的竖井，井壁裂隙发育、岩体偏碎。条目重点讲锚点避让碎裂带的方法，以及为什么这条井不建议单人下降。</p>
+                <div class="card-meta"><span class="score">8.5</span><span>落差 118m</span><span>3 段绳降</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-key="矿井 废弃 江西 支护">
+              <img class="card-img" src="https://picsum.photos/seed/jiangxi-kuangjing12/400/300" width="400" height="300" loading="lazy" alt="江西废弃钨矿井下木支护巷道">
+              <div class="card-body">
+                <span class="card-tag">废弃矿井</span>
+                <h3>江西 · 废弃钨矿三号斜井</h3>
+                <div class="card-tags"><span>木支护</span><span>气体检测</span></div>
+                <p class="card-desc">保留完整木支护巷道的旧矿井，分三层平巷。条目附四合一气体检测读数与必须撤离的数值阈值，属专业级，不建议无证进入。</p>
+                <div class="card-meta"><span class="score">7.9</span><span>斜井 340m</span><span>3 层平巷</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-key="洞穴摄影 冷光 长曝光">
+              <img class="card-img" src="https://picsum.photos/seed/dongxue-sheying08/400/300" width="400" height="300" loading="lazy" alt="洞穴内冷光源补光下的石幔长曝光照片">
+              <div class="card-body">
+                <span class="card-tag">洞穴摄影</span>
+                <h3>冷光补光拍石幔的三种布光</h3>
+                <div class="card-tags"><span>长曝光</span><span>色温 5600K</span></div>
+                <p class="card-desc">对比单侧侧光、双灯夹光与背光勾边三种布光在石幔上的表现，给出 ISO、快门与补光角度组合，附一张同机位的失败样张说明原因。</p>
+                <div class="card-meta"><span class="score">8.6</span><span>曝光 8—30s</span><span>3 套方案</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-key="测绘 图纸 激光测距">
+              <img class="card-img" src="https://picsum.photos/seed/cehui-tuzhi19/400/300" width="400" height="300" loading="lazy" alt="洞穴激光测距与手绘平面图对照">
+              <div class="card-body">
+                <span class="card-tag">测绘图纸</span>
+                <h3>用激光测距仪重绘旧矿井平面</h3>
+                <div class="card-tags"><span>闭合导线</span><span>误差控制</span></div>
+                <p class="card-desc">记录一次 6 人小组对 340 米斜井的重测过程，讲清闭合导线怎么布、误差控制在多少算合格，以及手绘图转数字图的步骤。</p>
+                <div class="card-meta"><span class="score">8.3</span><span>测点 62 个</span><span>闭合差 0.4%</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-key="救援 担架 竖井 提升">
+              <img class="card-img" src="https://picsum.photos/seed/jiuyuan-danjia26/400/300" width="400" height="300" loading="lazy" alt="竖井救援演练中的担架垂直提升系统">
+              <div class="card-body">
+                <span class="card-tag">安全救援</span>
+                <h3>竖井伤员垂直提升演练</h3>
+                <div class="card-tags"><span>3:1 滑轮组</span><span>担架固定</span></div>
+                <p class="card-desc">完整复盘一次 72 米井下的伤员提拉演练，包括 3:1 滑轮组架设、担架四点固定与井口交接流程，列出最容易出错的三个环节。</p>
+                <div class="card-meta"><span class="score">9.1</span><span>提升 72m</span><span>耗时 46min</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-key="装备 头灯 绳索 清单">
+              <img class="card-img" src="https://picsum.photos/seed/zhuangbei-qingdan41/400/300" width="400" height="300" loading="lazy" alt="探洞装备平铺：头灯、静力绳、安全带与主锁">
+              <div class="card-body">
+                <span class="card-tag">装备清单</span>
+                <h3>单绳下降的 12 件基础装备</h3>
+                <div class="card-tags"><span>静力绳</span><span>双备份</span></div>
+                <p class="card-desc">从安全带、胸升、手升到主锁与备份绳，逐件说明选择依据与常见误配，特别标注哪些部件绝不能省、哪些可以按预算替换。</p>
+                <div class="card-meta"><span class="score">8.9</span><span>12 件</span><span>预算 3 档</span></div>
+              </div>
+            </article>
+
+          </div>
+          <div class="no-result" id="cardNoResult">没有匹配的洞穴条目，试试“竖井”“暗河”“矿井”或具体洞名。</div>
+        </section>
+
+        <!-- 3 最新更新 -->
+        <section class="section" id="updates">
+          <div class="section-head">
+            <h2>最新更新与动态</h2>
+            <span class="sub">档案上线、直播预告与规则调整</span>
+          </div>
+          <ul class="update-list">
+            <li><span class="u-time">11-29</span><div class="u-main"><b>贵州双河洞第 9 支洞 · 下集</b><span>补入石笋群特写与三条支线岔口判断，正片 24 分钟已上线。</span></div><span class="u-badge new">新上线</span></li>
+            <li><span class="u-time">11-28</span><div class="u-main"><b>浙江仙居竖井 · 装备复盘</b><span>新增雨天井壁渗水的锚点复检流程，附带一段 40 秒实测渗水画面。</span></div><span class="u-badge new">已更新</span></li>
+            <li><span class="u-time">11-27</span><div class="u-main"><b>广西乐业暗河 · 水温数据</b><span>补齐四个测点的水温与流速读数，涉水深度分界点上移到 0.8 米。</span></div><span class="u-badge">数据修订</span></li>
+            <li><span class="u-time">11-26</span><div class="u-main"><b>重庆武隆新贯通竖井</b><span>井壁裂隙段锚点方案改版，第二段下降改走东侧岩柱。</span></div><span class="u-badge">路线调整</span></li>
+            <li><span class="u-time">11-25</span><div class="u-main"><b>江西钨矿三号斜井 · 气体阈值</b><span>一氧化碳报警阈值下调至 25ppm，条目内数值同步替换。</span></div><span class="u-badge">规则更新</span></li>
+            <li><span class="u-time">11-24</span><div class="u-main"><b>洞穴摄影布光合集</b><span>新增背光勾边一组样张，附同样机位下的失败样张对照。</span></div><span class="u-badge">新增样张</span></li>
+            <li><span class="u-time">11-22</span><div class="u-main"><b>竖井救援演练 · 完整版</b><span>补入井口交接的 3 分钟全流程，标出最容易漏检的两个卡扣。</span></div><span class="u-badge">补全</span></li>
+            <li><span class="u-time">11-21</span><div class="u-main"><b>本周直播：探洞装备怎么挑</b><span>11 月 30 日 20:00，现场拆解静力绳与主锁的选型逻辑。</span></div><span class="u-badge new">直播预告</span></li>
+            <li><span class="u-time">11-20</span><div class="u-main"><b>激光测距重绘矿井平面</b><span>公开 62 个测点的原始记录表，可对照闭合导线自查误差。</span></div><span class="u-badge">资料公开</span></li>
+            <li><span class="u-time">11-18</span><div class="u-main"><b>新增“溶洞入门”分类</b><span>把四条有栈道照明的溶洞单列，便于第一次下洞的人筛选。</span></div><span class="u-badge">栏目调整</span></li>
+          </ul>
+        </section>
+
+        <!-- 4 分类入口（含筛选） -->
+        <section class="section" id="catalog">
+          <div class="section-head">
+            <h2>分类索引</h2>
+            <span class="sub">点击分类可筛选上方条目</span>
+          </div>
+          <div class="filter-bar" role="group" aria-label="按洞穴类型筛选">
+            <button type="button" class="active" data-filter="all">全部</button>
+            <button type="button" data-filter="溶洞">溶洞探险</button>
+            <button type="button" data-filter="竖井">竖井绳降</button>
+            <button type="button" data-filter="暗河">地下暗河</button>
+            <button type="button" data-filter="矿井">废弃矿井</button>
+            <button type="button" data-filter="摄影">洞穴摄影</button>
+            <button type="button" data-filter="测绘">测绘图纸</button>
+            <button type="button" data-filter="救援">安全救援</button>
+            <button type="button" data-filter="装备">装备清单</button>
+          </div>
+          <div class="filter-result" id="filterResult">当前显示全部 9 条条目</div>
+          <div class="cat-grid" id="catGrid">
+            <div class="cat-item" data-key="溶洞"><b>溶洞探险</b><span>钟乳石、石笋、地下大厅，技术门槛最低</span></div>
+            <div class="cat-item" data-key="竖井"><b>竖井绳降</b><span>单绳技术下降，看落差与锚点条件</span></div>
+            <div class="cat-item" data-key="暗河"><b>地下暗河</b><span>涉水与潜水段，水温流速是关键</span></div>
+            <div class="cat-item" data-key="矿井"><b>废弃矿井</b><span>人工巷道，看支护与气体读数</span></div>
+            <div class="cat-item" data-key="摄影"><b>洞穴摄影</b><span>冷光补光、长曝光与色温控制</span></div>
+            <div class="cat-item" data-key="测绘"><b>测绘图纸</b><span>激光测距、闭合导线与图面转换</span></div>
+            <div class="cat-item" data-key="救援"><b>安全与救援</b><span>担架提升、滑轮组与撤离预案</span></div>
+            <div class="cat-item" data-key="装备"><b>装备清单</b><span>绳索、安全带、头灯与备份配置</span></div>
+          </div>
+        </section>
+
+        <!-- 5 深度解析 -->
+        <section class="section deep" id="deep">
+          <div class="section-head">
+            <h2>深度解析：四类洞穴的差异与判断依据</h2>
+            <span class="sub">从形态、技术到数据的横向比较</span>
+          </div>
+          <p>
+            同样叫“探洞”，溶洞与竖井的实际体验差距可能比想象中大。把直捣穴底免 收录的条目横向摆开看，真正决定一次下洞能不能成行的，是下面这几个维度的组合。
+          </p>
+
+          <h3>一、形态决定了你看到什么</h3>
+          <p>
+            溶洞的核心看点是沉积景观：钟乳石、石幔、石笋与边石坝，形成速度以万年计，一旦破坏不可恢复，所以这类洞穴多数已划为景区或有严格限流。
+            竖井的核心看点是垂直空间本身，井口到井底的落差、井壁的岩层剖面、井底是否与暗河连通，这些才是价值所在。
+            地下暗河看水流形态与河床，废弃矿井看人工支护的保存程度。四者没有高下，但期待的“看点”完全不同。
+          </p>
+
+          <h3>二、技术门槛的三个分界</h3>
+          <ul>
+            <li><strong>无绳 vs 有绳：</strong>只要需要绳降，就必须有 SRT 训练与双备份，这是最硬的一条线。</li>
+            <li><strong>干洞 vs 涉水：</strong>涉水段要额外考虑水温、流速与失温，14℃ 的水里待 20 分钟就足以让手部失去精细操作能力。</li>
+            <li><strong>自然洞穴 vs 人工矿井：</strong>矿井的支护会老化，木支护腐朽后塌方往往无明显预兆，气体也会异常积聚。</li>
+          </ul>
+
+          <h3>三、判断一条洞穴档案是否可信</h3>
+          <p>
+            一条值得参考的档案，至少应同时给出深度或长度、下降段数、往返耗时、撤离路线四项。缺任何一项，都只能当风光片看，不能当行程依据。
+            其次看数据来源：是实测还是转述，有没有测点记录、有没有标注测量日期。最后看风险披露是否具体——写“注意安全”没有意义，
+            写清“雨天井壁渗水、锚点需复检、第二段改走东侧岩柱”才有参考价值。
+          </p>
+
+          <h3>四、按预算与经验分配内容消费</h3>
+          <p>
+            刚接触的人，优先看带栈道照明的溶洞与装备清单，先建立空间感与器材认知；有绳索基础后，再看竖井的锚点方案与救援演练；
+            涉水与矿井类条目，建议先看完整撤离预案，再决定要不要看下降过程。这个顺序能避免被画面带着走，高估自己的准备程度。
+          </p>
+        </section>
+
+        <!-- 6 体验指南 -->
+        <section class="section" id="guide">
+          <div class="section-head">
+            <h2>体验指南：内容消费顺序</h2>
+            <span class="sub">从哪看起、怎么判断值不值得投入时间</span>
+          </div>
+          <ol class="steps">
+            <li><b>先看有栈道的溶洞，建立空间感</b><span>钟乳石大厅类条目门槛低，能帮你理解洞穴的尺度与光线条件，也更容易判断自己是否真的喜欢封闭空间。</span></li>
+            <li><b>再看装备清单，对照自己的器材</b><span>重点看静力绳长度、主锁数量与备份配置，判断自己的装备是否支撑得起想看的条目。</span></li>
+            <li><b>然后看竖井的锚点与下降段数</b><span>两段以上绳降的竖井，换绳平台的设置方式差异很大，先看平台再决定是否列入计划。</span></li>
+            <li><b>涉水与矿井类，先看撤离预案再看过程</b><span>这两类的风险集中在“出不来”，先确认撤离路线与备用出口，比看下降过程更重要。</span></li>
+            <li><b>最后用测绘图纸核对数据</b><span>有测点记录的条目可信度更高，闭合差在 1% 以内的平面图基本可以作为路线参考。</span></li>
+          </ol>
+          <p style="margin-top:14px;color:var(--text-3);font-size:13px">
+            判断一条条目值不值得看，可以只问三个问题：深度数据是否实测、撤离路线是否写清、风险披露是否具体到位置。三个都是“是”，再投入时间。
+          </p>
+        </section>
+
+        <!-- 7 FAQ -->
+        <section class="section faq" id="faq">
+          <div class="section-head">
+            <h2>常见问题</h2>
+            <span class="sub">新手最常问的 6 个问题</span>
+          </div>
+          <details>
+            <summary>第一次接触洞穴探险，从哪个条目看起比较好？</summary>
+            <p class="a">建议先看有栈道照明的溶洞条目，比如贵州双河洞第 9 支洞这类徒步段，全程有照明、无需绳索，能先确认自己是否适应封闭环境与长时间弱光。看完再对照装备清单，判断下一步要不要接触绳索技术。</p>
+          </details>
+          <details>
+            <summary>竖井绳降和溶洞徒步最主要的区别是什么？</summary>
+            <p class="a">核心区别在“退出能力”。溶洞徒步随时可以原路返回；竖井一旦下降，回撤必须靠上升技术或预设的提升系统，因此对双备份、锚点复检和人员配合的要求高得多。落差超过 50 米的竖井，通常不建议新手单独下降。</p>
+          </details>
+          <details>
+            <summary>地下暗河的水温一般是多少，需要什么装备？</summary>
+            <p class="a">多数地下暗河常年维持在 12—16℃，比体感温度低很多。即使只是齐膝涉水，也建议穿湿式潜水服或保暖内层，并配救生衣。流速超过 1 米/秒的河段，应视为不可徒步通过。</p>
+          </details>
+          <details>
+            <summary>废弃矿井为什么比自然洞穴更危险？</summary>
+            <p class="a">主要有三点：木支护会腐朽，塌方前往往没有明显声响预兆；通风系统失效后，一氧化碳、硫化氢与缺氧会同时出现；巷道分叉多且缺乏自然参照，容易迷路。进入前必须做气体检测，并记录每条岔口的编号。</p>
+          </details>
+          <details>
+            <summary>判断一条洞穴档案是否靠谱，看哪几项数据？</summary>
+            <p class="a">看四项：深度或长度、下降段数、往返耗时、撤离路线。再看数据是否标注实测与测量日期。四项齐全且标注实测的条目，才适合作为行程参考；缺项的更适合当风光内容看。</p>
+          </details>
+          <details>
+            <summary>洞穴摄影为什么强调冷光和长曝光？</summary>
+            <p class="a">洞穴内没有自然光，只能靠补光塑造体积感。色温 5600K 左右的冷光能突出石幔的层次，避免暖光把岩石照成一片黄。长曝光（8—30 秒）则是为了让小功率补光在多个位置逐次点亮，形成均匀的照明效果。</p>
+          </details>
+        </section>
+
+        <!-- 8 用户评论 -->
+        <section class="section" id="comments">
+          <div class="section-head">
+            <h2>洞友评论</h2>
+            <span class="sub">围绕具体条目与技术细节的 14 条</span>
+          </div>
+          <div class="comment-grid">
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#c8f06a">岩</span><b>岩壁上的猫</b><time>11-29</time></div><p>仙居那条竖井的中段平台太关键了，之前看别的记录没提换绳点，一直以为要一口气降到底。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#5fd6a8">暗</span><b>暗河摆渡人</b><time>11-28</time></div><p>乐业坑底水温 14℃ 是真的，涉水二十分钟手指就不听使唤了，建议把保暖内层写进必备清单。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#e8a34a">绳</span><b>绳结打三遍</b><time>11-28</time></div><p>救援演练那期把井口交接的卡扣漏检讲得很细，这种细节平时训练最容易忽略。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#8fb8f0">测</span><b>测距仪不离手</b><time>11-27</time></div><p>闭合差 0.4% 在 340 米斜井里算不错了，不过测点 62 个偏少，支巷多的话建议加密。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#d0a0e0">矿</span><b>矿井口的风</b><time>11-27</time></div><p>江西那个钨矿的木支护保存得确实好，但第三层平巷有几根明显下沉，不建议再往里走。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#f0a0a0">摄</span><b>石幔逆光</b><time>11-26</time></div><p>三种布光里背光勾边那组最好看，但实拍时补光位置很难摆，井壁太窄，脚架都放不开。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#a0e0c0">双</span><b>双河洞常客</b><time>11-26</time></div><p>第 9 支洞下集的岔口判断很实用，我第一次去就在第二个岔口走错了，白折返四十分钟。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#c8f06a">武</span><b>武隆雾中人</b><time>11-25</time></div><p>新贯通那条井第二段改走东侧岩柱是对的，西侧裂隙带看着就悬，敲上去声音发空。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#5fd6a8">装</span><b>装备控老周</b><time>11-25</time></div><p>12 件基础装备里把胸升和手升分开讲，比笼统说“上升器”清楚多了，新手容易在这搞混。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#e8a34a">慢</span><b>慢半拍下井</b><time>11-24</time></div><p>内容不错，就是竖井条目更新偏慢，希望多补几条 50 米以内的入门井，落差太大看着有压力。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#8fb8f0">气</span><b>气体检测员</b><time>11-23</time></div><p>一氧化碳阈值调到 25ppm 合理，之前 50ppm 太宽了，矿井里这个浓度已经会头晕。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#d0a0e0">头</span><b>头灯三档</b><time>11-22</time></div><p>装备清单里没提备用电池的低温表现，洞穴里 10℃ 左右，锂电池掉电比想象快。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#f0a0a0">初</span><b>第一次下洞</b><time>11-21</time></div><p>按指南顺序先看了双河洞，确实比直接看竖井好懂，至少知道洞穴里有多黑多大了。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar" style="background:#a0e0c0">撤</span><b>撤离路线党</b><time>11-20</time></div><p>建议每条条目都把撤离路线单独列一段，现在有的写在正文里，翻起来不太方便。</p></div>
+          </div>
+        </section>
+
+        <!-- 9 相关资讯 -->
+        <section class="section" id="news">
+          <div class="section-head">
+            <h2>相关资讯</h2>
+            <span class="sub">洞穴领域近期具体动态</span>
+          </div>
+          <div class="news-list">
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/zixun-shuanghe55/600/400" width="600" height="400" loading="lazy" alt="贵州双河洞支洞测绘现场">
+              <div>
+                <span class="date">2026-11-28</span>
+                <h3>双河洞系统新增 3.2 公里支洞测绘数据</h3>
+                <p>最新一轮测绘把第 9 支洞与西侧盲洞连通，洞道总长数据更新，相关剖面图已公开。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/zixun-xianju61/600/400" width="600" height="400" loading="lazy" alt="浙江仙居竖井雨天井壁渗水">
+              <div>
+                <span class="date">2026-11-26</span>
+                <h3>仙居竖井发布雨季下降限制建议</h3>
+                <p>连续降雨后井壁渗水加剧，锚点需复检，建议将下降计划推迟至雨后 48 小时。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/zixun-leye67/600/400" width="600" height="400" loading="lazy" alt="广西乐业天坑底部暗河涉水段">
+              <div>
+                <span class="date">2026-11-24</span>
+                <h3>乐业天坑暗河涉水深度分界点上调</h3>
+                <p>根据新测流速数据，安全涉水深度由 1.0 米下调至 0.8 米，超过需改用绳索保护。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/zixun-kuangjing73/600/400" width="600" height="400" loading="lazy" alt="废弃矿井气体检测仪读数">
+              <div>
+                <span class="date">2026-11-21</span>
+                <h3>废弃矿井探访气体报警阈值统一调整</h3>
+                <p>多家探洞团体把一氧化碳报警阈值下调至 25ppm，硫化氢维持 10ppm，并要求双机互检。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/zixun-sheying79/600/400" width="600" height="400" loading="lazy" alt="洞穴冷光补光设备架设">
+              <div>
+                <span class="date">2026-11-19</span>
+                <h3>洞穴摄影补光设备轻量化趋势明显</h3>
+                <p>小功率可串联补光灯在长曝光方案中普及，单灯重量降到 200 克以内，布光位更灵活。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/zixun-cehui83/600/400" width="600" height="400" loading="lazy" alt="洞穴测绘手绘平面图与数字图对照">
+              <div>
+                <span class="date">2026-11-16</span>
+                <h3>洞穴测绘图纸公开测点原始记录成惯例</h3>
+                <p>越来越多探洞小组在发布平面图时同步公开测点表，便于他人复核闭合差与测量日期。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10 相关推荐 -->
+        <section class="section" id="related">
+          <div class="section-head">
+            <h2>相关推荐</h2>
+            <span class="sub">延伸方向与具体条目索引</span>
+          </div>
+          <div class="tag-index">
+            <a href="#featured">双河洞支洞测绘</a>
+            <a href="#featured">单绳技术 SRT 入门</a>
+            <a href="#featured">竖井锚点避让碎裂带</a>
+            <a href="#deep">暗河涉水失温判断</a>
+            <a href="#featured">废弃矿井气体检测</a>
+            <a href="#guide">洞穴冷光补光布位</a>
+            <a href="#featured">闭合导线误差控制</a>
+            <a href="#faq">溶洞与竖井门槛对比</a>
+          </div>
+        </section>
+
+        <!-- 11 补充板块：热门榜单 -->
+        <section class="section" id="ranking">
+          <div class="section-head">
+            <h2>本月洞穴条目热度榜</h2>
+            <span class="sub">按播放完成度与收藏量综合排序</span>
+          </div>
+          <ol class="rank-list">
+            <li><div><b>贵州双河洞 · 第 9 支洞</b><span>1.8 公里徒步段 · 两处 20 米级石笋群</span></div><span class="heat">9.2 分</span></li>
+            <li><div><b>竖井伤员垂直提升演练</b><span>3:1 滑轮组 · 72 米提拉全流程</span></div><span class="heat">9.1 分</span></li>
+            <li><div><b>广西乐业 · 天坑底部暗河</b><span>涉水 400 米 · 水温 14℃</span></div><span class="heat">9.0 分</span></li>
+            <li><div><b>单绳下降的 12 件基础装备</b><span>静力绳 · 双备份 · 三档预算</span></div><span class="heat">8.9 分</span></li>
+            <li><div><b>浙江仙居 · 72 米竖井</b><span>两段下降 · 中段天然平台换绳</span></div><span class="heat">8.8 分</span></li>
+            <li><div><b>冷光补光拍石幔的三种布光</b><span>侧光 · 夹光 · 背光勾边</span></div><span class="heat">8.6 分</span></li>
+            <li><div><b>重庆武隆 · 新贯通竖井</b><span>落差 118 米 · 三段绳降</span></div><span class="heat">8.5 分</span></li>
+            <li><div><b>用激光测距仪重绘旧矿井平面</b><span>62 个测点 · 闭合差 0.4%</span></div><span class="heat">8.3 分</span></li>
+          </ol>
+        </section>
+
+      </div>
+
+      <!-- ============ 右辅助栏 ============ -->
+      <aside class="aside-col" aria-label="辅助信息">
+        <div class="aside-card">
+          <h3>本周热看</h3>
+          <ul class="hot-list">
+            <li><span class="n">1</span><a href="#featured">双河洞第 9 支洞下集</a></li>
+            <li><span class="n">2</span><a href="#featured">仙居竖井雨天锚点复检</a></li>
+            <li><span class="n">3</span><a href="#featured">竖井伤员提拉演练</a></li>
+            <li><span class="n">4</span><a href="#featured">乐业暗河涉水分界点</a></li>
+            <li><span class="n">5</span><a href="#featured">12 件基础装备清单</a></li>
+            <li><span class="n">6</span><a href="#featured">石幔背光勾边布光</a></li>
+          </ul>
+        </div>
+
+        <div class="aside-card">
+          <h3>绳降必备清单</h3>
+          <ul class="gear-list">
+            <li>静力绳 10.5mm<em>≥ 井深 ×2</em></li>
+            <li>全身安全带<em>含胸环</em></li>
+            <li>手升 + 胸升<em>各 1</em></li>
+            <li>主锁<em>≥ 6 把</em></li>
+            <li>头盔 + 主副头灯<em>双光源</em></li>
+            <li>四合一气体检测仪<em>矿井必备</em></li>
+          </ul>
+        </div>
+
+        <div class="aside-card">
+          <h3>数据说明</h3>
+          <p class="aside-note">条目中的深度、落差与测点数据来自现场实测或测绘小组公开记录，测量日期随条目标注。装备清单为通用配置参考，实际配置需按具体洞穴条件调整。</p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<!-- ============ 页尾 ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="直捣穴底免 返回顶部">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="22" fill="none" stroke="#5fd6a8" stroke-width="2" opacity=".5"/>
+            <path d="M10 15 L24 34 L38 15" fill="none" stroke="#c8f06a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="24" cy="37.5" r="2.4" fill="#c8f06a"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">直捣穴底免</span>
+            <span class="brand-sub">Cave Descent</span>
+          </span>
+        </a>
+        <p>把镜头带进竖井底部与暗河尽头的洞穴实拍企划，记录溶洞、竖井、暗河与废弃矿井的真实下降过程与可核对的数据。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#featured">精选洞穴条目</a></li>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#ranking">本月热度榜</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>分类索引</h4>
+        <ul>
+          <li><a href="#catalog">溶洞探险</a></li>
+          <li><a href="#catalog">竖井绳降</a></li>
+          <li><a href="#catalog">地下暗河</a></li>
+          <li><a href="#catalog">废弃矿井</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>入门与安全</h4>
+        <ul>
+          <li><a href="#guide">体验指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#featured">装备清单</a></li>
+          <li><a href="#comments">洞友评论</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 直捣穴底免 · 洞穴实拍内容企划</span>
+      <span>条目数据为现场实测或测绘小组公开记录，装备与安全数值仅供参考，实际下洞须由持证人员评估。</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 分类筛选 ---------- */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-bar button'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var catItems = Array.prototype.slice.call(document.querySelectorAll('#catGrid .cat-item'));
+  var filterResult = document.getElementById('filterResult');
+  var cardNoResult = document.getElementById('cardNoResult');
+
+  function applyFilter(key){
+    var shown = 0;
+    cards.forEach(function(card){
+      var k = card.getAttribute('data-key') || '';
+      var match = (key === 'all') || k.indexOf(key) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    catItems.forEach(function(item){
+      var k = item.getAttribute('data-key') || '';
+      var match = (key === 'all') || (k === key);
+      item.classList.toggle('hide', !match);
+    });
+    if(filterResult){
+      filterResult.textContent = (key === 'all')
+        ? '当前显示全部 ' + cards.length + ' 条条目'
+        : '已筛选「' + key + '」相关条目，共 ' + shown + ' 条';
+    }
+    if(cardNoResult){
+      cardNoResult.classList.toggle('show', shown === 0);
+    }
+    filterBtns.forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-filter') === key);
+    });
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  catItems.forEach(function(item){
+    item.addEventListener('click', function(){
+      var k = item.getAttribute('data-key');
+      if(k){ applyFilter(k); }
+      var target = document.getElementById('catalog');
+      if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    });
+  });
+
+  /* ---------- 页面内搜索 ---------- */
+  var input = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+
+  function doSearch(){
+    var q = (input.value || '').trim();
+    if(!q){
+      applyFilter('all');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent + ' ' + (card.getAttribute('data-key') || '');
+      var match = text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    if(filterResult){
+      filterResult.textContent = '搜索「' + q + '」：命中 ' + shown + ' 条条目';
+    }
+    if(cardNoResult){
+      cardNoResult.textContent = '没有与「' + q + '」匹配的洞穴条目，试试“竖井”“暗河”“矿井”或具体洞名。';
+      cardNoResult.classList.toggle('show', shown === 0);
+    }
+    filterBtns.forEach(function(b){ b.classList.remove('active'); });
+    var featured = document.getElementById('featured');
+    if(featured){ featured.scrollIntoView({behavior:'smooth', block:'start'}); }
+  }
+
+  if(searchBtn){ searchBtn.addEventListener('click', doSearch); }
+  if(input){
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    input.addEventListener('input', function(){
+      if(input.value === ''){ applyFilter('all'); }
+    });
+  }
+
+  /* ---------- 随机一组洞穴 ---------- */
+  var randomBtn = document.getElementById('randomBtn');
+  if(randomBtn){
+    randomBtn.addEventListener('click', function(){
+      var visible = cards.filter(function(c){ return c.style.display !== 'none'; });
+      var pool = visible.length ? visible : cards;
+      var pick = pool[Math.floor(Math.random() * pool.length)];
+      if(pick){
+        pick.scrollIntoView({behavior:'smooth', block:'center'});
+        pick.style.transition = 'box-shadow .3s';
+        pick.style.boxShadow = '0 0 0 2px #c8f06a';
+        setTimeout(function(){ pick.style.boxShadow = ''; }, 1600);
+      }
+    });
+  }
+})();
+</script>
+</body>
+                </html>
